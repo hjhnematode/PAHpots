@@ -1,0 +1,48 @@
+Set,Set_name,KO,Gene,KEGG_symbols,Definition
+F1,Naphthalene-linked support / intermediates,K14578,nahAb/nagAb,"nahAb, nagAb, ndoA, nbzAb, dntAb","naphthalene 1,2-dioxygenase ferredoxin component"
+F1,Naphthalene-linked support / intermediates,K14581,nahAa/nagAa,"nahAa, nagAa, ndoR, nbzAa, dntAa","naphthalene 1,2-dioxygenase ferredoxin reductase component"
+F1,Naphthalene-linked support / intermediates,K14584,nahD,nahD,2-hydroxychromene-2-carboxylate isomerase
+F1,Naphthalene-linked support / intermediates,K14585,nahE,nahE,trans-o-hydroxybenzylidenepyruvate hydratase-aldolase
+F2,Salicylate / gentisate conversion,K00480,nahG,E1.14.13.1,salicylate hydroxylase
+F2,Salicylate / gentisate conversion,K18242,nagG,nagG,salicylate 5-hydroxylase large subunit
+F2,Salicylate / gentisate conversion,K18243,nagH,nagH,salicylate 5-hydroxylase small subunit
+F2,Salicylate / gentisate conversion,K00450,nagI/gentisate dioxygenase,E1.13.11.4,"gentisate 1,2-dioxygenase"
+F2,Salicylate / gentisate conversion,K01801,nagL,nagL,maleylpyruvate isomerase
+F2,Salicylate / gentisate conversion,K16165,nagK,nagK,fumarylpyruvate hydrolase
+F3,Phthalate conversion,K18068,pht3,pht3,"phthalate 4,5-dioxygenase"
+F3,Phthalate conversion,K18069,pht2,pht2,"phthalate 4,5-dioxygenase reductase component"
+F3,Phthalate conversion,K18067,pht4,pht4,"phthalate 4,5-cis-dihydrodiol dehydrogenase"
+F3,Phthalate conversion,K04102,pht5,pht5,"4,5-dihydroxyphthalate decarboxylase"
+F4,Benzoate / hydroxybenzoate conversion,K05549,benA,benA-xylX,"benzoate/toluate 1,2-dioxygenase subunit alpha"
+F4,Benzoate / hydroxybenzoate conversion,K05550,benB,benB-xylY,"benzoate/toluate 1,2-dioxygenase subunit beta"
+F4,Benzoate / hydroxybenzoate conversion,K05784,benC,benC-xylZ,"benzoate/toluate 1,2-dioxygenase reductase component"
+F4,Benzoate / hydroxybenzoate conversion,K05783,benD,benD-xylL,dihydroxycyclohexadiene carboxylate dehydrogenase
+F4,Benzoate / hydroxybenzoate conversion,K00481,pobA,pobA,p-hydroxybenzoate 3-monooxygenase
+F5,Catechol ortho-cleavage,K03381,catA,catA,"catechol 1,2-dioxygenase"
+F5,Catechol ortho-cleavage,K01856,catB,catB,muconate cycloisomerase
+F5,Catechol ortho-cleavage,K03464,catC,catC,muconolactone D-isomerase
+F6,Catechol meta-cleavage / downstream,K00446,dmpB/xylE,"dmpB, xylE","catechol 2,3-dioxygenase"
+F6,Catechol meta-cleavage / downstream,K07104,catE,catE,"catechol 2,3-dioxygenase"
+F6,Catechol meta-cleavage / downstream,K10217,dmpC/xylG,"dmpC, xylG, praB",aminomuconate-semialdehyde/2-hydroxymuconate-6-semialdehyde dehydrogenase
+F6,Catechol meta-cleavage / downstream,K01821,praC/xylH,"praC, xylH",4-oxalocrotonate tautomerase
+F6,Catechol meta-cleavage / downstream,K01617,dmpH/xylI,"dmpH, xylI, nahK",2-oxo-3-hexenedioate decarboxylase
+F6,Catechol meta-cleavage / downstream,K10216,dmpD/xylF,"dmpD, xylF",2-hydroxymuconate-semialdehyde hydrolase
+F6,Catechol meta-cleavage / downstream,K18364,bphH/xylJ,"bphH, xylJ, tesE",2-oxopent-4-enoate/cis-2-oxohex-4-enoate hydratase
+F6,Catechol meta-cleavage / downstream,K18365,bphI/xylK,"bphI, xylK, nahM, tesG",4-hydroxy-2-oxovalerate/4-hydroxy-2-oxohexanoate aldolase
+F6,Catechol meta-cleavage / downstream,K18366,bphJ/xylQ,"bphJ, xylQ, nahO, tesF",acetaldehyde/propanal dehydrogenase
+F6,Catechol meta-cleavage / downstream,K02554,mhpD,mhpD,2-keto-4-pentenoate hydratase
+F6,Catechol meta-cleavage / downstream,K01666,mhpE,mhpE,4-hydroxy 2-oxovalerate aldolase
+F6,Catechol meta-cleavage / downstream,K04073,mhpF,mhpF,acetaldehyde dehydrogenase
+F7,Protocatechuate cleavage / downstream,K00448,pcaG,pcaG,"protocatechuate 3,4-dioxygenase, alpha subunit"
+F7,Protocatechuate cleavage / downstream,K00449,pcaH,pcaH,"protocatechuate 3,4-dioxygenase, beta subunit"
+F7,Protocatechuate cleavage / downstream,K01857,pcaB,pcaB,"3-carboxy-cis,cis-muconate cycloisomerase"
+F7,Protocatechuate cleavage / downstream,K01607,pcaC,pcaC,4-carboxymuconolactone decarboxylase
+F7,Protocatechuate cleavage / downstream,K04100,ligA,ligA,"protocatechuate 4,5-dioxygenase, alpha chain"
+F7,Protocatechuate cleavage / downstream,K04101,ligB,ligB,"protocatechuate 4,5-dioxygenase, beta chain"
+F7,Protocatechuate cleavage / downstream,K10219,ligC,ligC,2-hydroxy-4-carboxymuconate semialdehyde hemiacetal dehydrogenase
+F7,Protocatechuate cleavage / downstream,K10220,ligJ,ligJ,4-oxalmesaconate hydratase
+F8,Beta-ketoadipate convergence,K01055,pcaD,pcaD,3-oxoadipate enol-lactonase
+F8,Beta-ketoadipate convergence,K14727,pcaL,pcaL,3-oxoadipate enol-lactonase / 4-carboxymuconolactone decarboxylase
+F8,Beta-ketoadipate convergence,K01031,pcaI,pcaI,"3-oxoadipate CoA-transferase, alpha subunit"
+F8,Beta-ketoadipate convergence,K01032,pcaJ,pcaJ,"3-oxoadipate CoA-transferase, beta subunit"
+F8,Beta-ketoadipate convergence,K07823,pcaF,pcaF,3-oxoadipyl-CoA thiolase
